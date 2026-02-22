@@ -1,0 +1,19 @@
+scanner:
+  nuclei_binary: nuclei
+  templates_path: ""
+  output_dir: outputs
+  rate_limit: 150
+  timeout: 15
+  retries: 1
+
+ai:
+  enabled: true
+  provider: local
+  model: gpt-4o-mini
+  temperature: 0.1
+
+storage:
+  sqlite_path: data/scans.db
+  enable_memory: true
+
+logging_level: INFO
